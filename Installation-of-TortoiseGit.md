@@ -1,4 +1,4 @@
-TortoiseGit is a GUI wrapper around git, and provides one of the cleaner user experiences. You'll need to download and install msysgit before installing TortoiseGit.    
+TortoiseGit is a GUI wrapper around git, and provides one of the cleaner user experiences. You'll need to download and install msysgit before installing TortoiseGit. Download latest version of TortoiseGit installer from [here](https://code.google.com/p/tortoisegit/wiki/Download).    
 
 1. Double click on the installer.    
 
