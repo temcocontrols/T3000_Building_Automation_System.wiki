@@ -1,6 +1,6 @@
 To use your Github account on a Windows machine, you'll need to generate a new RSA key. You'll also need the following tools installed:    
 
-* msysgit    
+* [msysgit](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Installation-of-msysgit)    
 * TortoiseGit    
 
 1) Generate a new RSA key    
@@ -61,4 +61,3 @@ Quick Links:
 [Wiki Home](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki)    
 [Introduction to T3000 project](https://github.com/temcocontrols/T3000_Building_Automation_System#t3000-building-automation-system)    
 ***    
-
