@@ -57,7 +57,8 @@ That’s it. Make sure to keep your private key somewhere safe. And do not forge
 
 ***   
 Quick Links:   
-[Wiki Home](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki)    
 [Setting up TortoiseGit](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Setting-up-TortoiseGit)       
+[Wiki Home](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki)    
+[Introduction to T3000 project](https://github.com/temcocontrols/T3000_Building_Automation_System#t3000-building-automation-system)    
 ***    
 
