@@ -4,6 +4,6 @@ In order to work on and contribute to T3000_Building_Automation_System project, 
 
 Have a look at readme.md for the overview of the project. 
 
-In order to setup TortoiseGit in order to work with Github.com, visit this page.
+In order to setup TortoiseGit to work with Github.com, visit this page.
 
 Day-to-day workflow is explained here (coming soon). 
