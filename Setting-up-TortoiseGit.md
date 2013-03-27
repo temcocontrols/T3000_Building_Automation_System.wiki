@@ -6,5 +6,6 @@ Setting up of TortoiseGit involves following steps:
 1. [Setting up SSH key](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Setting-up-SSH-key)  
 1. Working with repository    
 
+***
 [Home](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki)     
-
+***
