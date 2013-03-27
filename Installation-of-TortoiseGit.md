@@ -20,4 +20,10 @@ Click Install button.
 ![tortoisegit7completing.jpg](http://imageshack.us/a/img689/3710/tortoisegit7completing.jpg)    
 Click Finish.
 
-Your machine is now all set-up for playing with code on Github. You just need a Github account. 
+Your machine is now all set-up for playing with code on Github. You just need a Github account.     
+
+***   
+Quick Links:   
+[Wiki Home](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki)    
+[Setting up TortoiseGit](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Setting-up-TortoiseGit)       
+***    
