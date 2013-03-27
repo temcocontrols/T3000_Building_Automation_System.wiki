@@ -1,1 +1,9 @@
-Welcome to the T3000_Building_Automation_System wiki!
+Welcome to the T3000_Building_Automation_System wiki!    
+
+In order to work on and contribute to T3000_Building_Automation_System project, you as a developer need to follow certain instructions. Here, this wiki would include steps to get started, initial setup, and how day-to-day activity shall be performed in order to contribute productively towards the project. 
+
+Have a look at readme.md for the overview of the project. 
+
+In order to setup TortoiseGit in order to work with Github.com, visit this page.
+
+Day-to-day workflow is explained here (coming soon). 
