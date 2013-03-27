@@ -3,7 +3,7 @@ To use your Github account on a Windows machine, you'll need to generate a new R
 * msysgit    
 * TortoiseGit    
 
-1. Generate a new RSA key    
+1.    Generate a new RSA key    
 
 RSA is an asymmetric encryption algorithm used to authenticate users without using passwords. It's used instead of passwords simply because it provides a mechanism for verifying who you are without giving the other end of the connection information they can use to impersonate you.   
 
@@ -13,6 +13,6 @@ Since a private key can theoretically be stolen, it's encrypted with a password 
 
 To generate a new RSA key, you'll need to use a tool called Puttygen. It's installed along with TortoiseGit, and you may be able to find it in your start menu:    
 
-1. Once it is running, you will be presented with following screen:
+1.    Once it is running, you will be presented with following screen:
 
 
