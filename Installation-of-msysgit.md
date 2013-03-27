@@ -1,6 +1,4 @@
-1. Download latest version of msysgit installer from [here]
-
-(https://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git).   
+1. Download latest version of msysgit installer from [here](https://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git).   
 
 1. Double click on the setup file.    
 ![msysgit2exe.jpg](http://imageshack.us/a/img705/6518/msysgit2exe.jpg)   
@@ -8,13 +6,7 @@
 ![msysgit3welcome.jpg](http://imageshack.us/a/img46/1444/msysgit3welcome.jpg)
 1. Read GNU General Public License. Click Next.    
 ![msysgit4gnu.jpg](http://imageshack.us/a/img145/2489/msysgit4gnu.jpg)
-1. Select destination location. This is the directory where you want to install git. 
-
-Normally, default directory can be kept as it is. If you wish, you can change the directory 
-
-by clicking on Browse button. Here, we will install git in the default directory. (C:
-
-\Program Files (x86)\Git). Click Next.    
+1. Select destination location. This is the directory where you want to install git. Normally, default directory can be kept as it is. If you wish, you can change the directory by clicking on Browse button. Here, we will install git in the default directory. (C:\Program Files (x86)\Git). Click Next.    
 ![msysgit5destination.jpg](http://imageshack.us/a/img35/3051/msysgit5destination.jpg)
 1. If following dialog box appears, click Yes.   
 ![msysgit6confirmation.jpg](http://imageshack.us/a/img715/6282/msysgit6confirmation.jpg)
@@ -34,9 +26,5 @@ by clicking on Browse button. Here, we will install git in the default directory
 ***   
 Quick Links:   
 [Wiki Home](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki)    
-[Setting up TortoiseGit]
-
-(https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Setting-up-
-
-TortoiseGit)       
+[Setting up TortoiseGit](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Setting-up-TortoiseGit)       
 ***    
