@@ -1,6 +1,4 @@
-Latest version of msysgit installer can be downloaded from [here](https://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git).    
-
-1. Download git installer.   
+1. Download latest version of msysgit installer from [here](https://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git).   
 
 1. Double click on the setup file.    
 ![msysgit2exe.jpg](http://imageshack.us/a/img705/6518/msysgit2exe.jpg)   
