@@ -1,0 +1,8 @@
+Setting up of TortoiseGit involves following steps:  
+
+1. Installation of msysgit, the windows version of Git  
+1. Installation of TortoiseGit  
+1. Sign up for a github account  
+1. Setting up SSH key  
+1. Working with repository  
+
