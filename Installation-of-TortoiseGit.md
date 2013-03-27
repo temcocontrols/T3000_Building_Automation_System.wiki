@@ -9,10 +9,10 @@ TortoiseGit is a GUI wrapper around git, and provides one of the cleaner user ex
 Select ‘I accept…’ and click Next.
 1. Following screen appears.     
 ![tortoisegit4sshclient.jpg](http://imageshack.us/a/img833/831/tortoisegit4sshclient.jpg)    
-Make sure TortoisePLink is selected, and then press Next.
+Make sure TortoisePLink is selected, and then press Next.     
 1. Screen for custom setup appears.     
-![tortoisegit5custom.jpg](http://imageshack.us/a/img547/5555/tortoisegit5custom.jpg)    
-Click Next.
+![tortoisegit5custom.jpg](http://imageshack.us/a/img547/5555/tortoisegit5custom.jpg)      
+Click Next.     
 1. Following screen appears.    
 ![tortoisegit6ready.jpg](http://imageshack.us/a/img14/5886/tortoisegit6ready.jpg)    
 Click Install button.
