@@ -7,6 +7,6 @@ Setting up of TortoiseGit involves following steps:
 1. Working with repository    
 
 ***   
-Quick Links:
+Quick Links:   
 [Home](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki)     
 ***
