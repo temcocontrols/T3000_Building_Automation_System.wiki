@@ -2,7 +2,7 @@ This is our T3000 Building Automation front end, a mature project for managing t
 
 If you're concerned about putting in effort into a project which suddenly goes dark or becomes closed source Temco has been around for a while, since 1969 actually. And we've never charged licence fees for our software since we started making building automation gear 25 years ago. Drop me an email and I'll hook you up with the developers. 
 
-Regards, 
+Regards,    
 Maurice Duteau    
 General Manager    
 Temco Controls    
