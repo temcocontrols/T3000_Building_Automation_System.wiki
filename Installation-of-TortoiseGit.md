@@ -24,6 +24,7 @@ Your machine is now all set-up for playing with code on Github. You just need a 
 
 ***   
 Quick Links:   
-[Wiki Home](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki)    
 [Setting up TortoiseGit](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Setting-up-TortoiseGit)       
+[Wiki Home](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki)    
+[Introduction to T3000 project](https://github.com/temcocontrols/T3000_Building_Automation_System#t3000-building-automation-system)    
 ***    
