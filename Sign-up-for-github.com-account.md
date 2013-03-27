@@ -1,4 +1,4 @@
-1. Go to github.com website.    
+1. Go to github.com website.     
 ![github1gothere.jpg](http://imageshack.us/a/img692/3276/github1gothere.jpg)     
 
 1. To setup github account, enter username, email id and password. Click ‘Sign up for free’.    
