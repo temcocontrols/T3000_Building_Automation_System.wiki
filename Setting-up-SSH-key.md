@@ -54,3 +54,10 @@ Open web browser. Log in to your github account. In the top right corner click y
 
 Finally click ‘Add Key’.    
 That’s it. Make sure to keep your private key somewhere safe. And do not forget your passphrase.     
+
+***   
+Quick Links:   
+[Wiki Home](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki)    
+[Setting up TortoiseGit](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Setting-up-TortoiseGit)       
+***    
+
