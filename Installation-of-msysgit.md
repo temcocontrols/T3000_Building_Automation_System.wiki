@@ -25,5 +25,5 @@
 
 ***   
 Quick Links:   
-[Home](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki) [Setting up TortoiseGit]    
+[Home](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki)   [Setting up TortoiseGit](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Setting-up-TortoiseGit)       
 ***
