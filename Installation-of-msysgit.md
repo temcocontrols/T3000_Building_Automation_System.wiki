@@ -21,4 +21,9 @@
 1. Setup will progress.    
 ![msysgit11installing.jpg](http://imageshack.us/a/img39/7315/msysgit11installing.jpg)
 1. Click Finish to complete the setup.  
-![msysgit12completing.jpg](http://imageshack.us/a/img543/966/msysgit12completing.jpg)
+![msysgit12completing.jpg](http://imageshack.us/a/img543/966/msysgit12completing.jpg)    
+
+***   
+Quick Links:   
+[Home](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki) [Setting up TortoiseGit]    
+***
