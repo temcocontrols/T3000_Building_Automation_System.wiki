@@ -1,3 +1,5 @@
+Latest version of executable can be downloaded from [here](https://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git).    
+
 1. Download git installer.   
 
 1. Double click on the setup file.    
