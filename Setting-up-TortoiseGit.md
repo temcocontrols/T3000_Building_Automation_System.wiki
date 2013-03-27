@@ -8,5 +8,6 @@ Setting up of TortoiseGit involves following steps:
 
 ***   
 Quick Links:   
-[Home](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki)     
+[Wiki Home](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki)     
 ***
+
