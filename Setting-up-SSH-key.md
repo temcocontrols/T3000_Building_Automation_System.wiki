@@ -14,3 +14,5 @@ Since a private key can theoretically be stolen, it's encrypted with a password 
 To generate a new RSA key, you'll need to use a tool called Puttygen. It's installed along with TortoiseGit, and you may be able to find it in your start menu:    
 
 1. Once it is running, you will be presented with following screen:
+
+
