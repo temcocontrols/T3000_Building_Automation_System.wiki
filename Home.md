@@ -6,4 +6,9 @@ Have a look at readme.md for the overview of the project.
 
 In order to setup TortoiseGit to work with Github.com, visit [this](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Setting-up-TortoiseGit) page.
 
-Day-to-day workflow is explained here (coming soon). 
+Day-to-day workflow is explained here (coming soon).    
+
+***    
+Quick Links:    
+[Introduction to T3000 project](https://github.com/temcocontrols/T3000_Building_Automation_System#t3000-building-automation-system)
+***   
