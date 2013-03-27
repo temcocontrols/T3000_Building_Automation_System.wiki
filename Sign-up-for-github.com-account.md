@@ -10,3 +10,9 @@
 1. Now your github account is ready and you are good to go.    
 ![github4done.jpg](http://imageshack.us/a/img21/2273/github4done.jpg)    
 
+***   
+Quick Links:   
+[Wiki Home](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki)    
+[Setting up TortoiseGit](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Setting-up-TortoiseGit)       
+***    
+
