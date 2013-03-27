@@ -32,7 +32,7 @@ Enter your chosen passphrase into both the ‘Key passphrase’ and ‘Confirm p
 Then, click Save private key and save it somewhere safe.     
 Don't close the window yet. You'll need all of the text in the Public key for pasting... box for the next step.     
 
-5) Give your public key to github.    
+5) Give your public key to github.     
 
 Open web browser. Log in to your github account. In the top right corner click your username.    
 ![sshkey5githublogin.jpg](http://imageshack.us/a/img32/8353/sshkey5githublogin.jpg)    
