@@ -8,11 +8,10 @@
 
 ### Compiling T3000 project
 
-1. 
+1. [Compilation of project](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Compilation-of-project)    
 
 
 ***   
 Quick Links:   
 [Wiki Home](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki)     
 ***
-
