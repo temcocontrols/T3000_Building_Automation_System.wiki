@@ -1,4 +1,4 @@
-# Setting up of TortoiseGit involves following steps:   
+## Setting up of TortoiseGit involves following steps:   
 
 1. [Installation of msysgit](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Installation-of-msysgit), the windows version of Git  
 1. [Installation of TortoiseGit](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Installation-of-TortoiseGit)  
