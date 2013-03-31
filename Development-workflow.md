@@ -11,7 +11,7 @@ Development workflow for working with T3000 Building Automation Project can be d
 1. Day-to-day activities    
 
 ### 1. One-time activity     
-1.1 Forking base repo    
+1.1 [Forking base repo](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Forking-base-repo)    
 1.2 Cloning the fork     
 
 ### 2. Day-to-day activities    
