@@ -1,4 +1,16 @@
-as
+1. Developer logs in     
+![forking1login.jpg](http://imageshack.us/a/img855/268/forking1login.jpg)     
+
+1. Generate and add SSH key     
+![forking2generatessh.jpg](http://imageshack.us/a/img841/7046/forking2generatessh.jpg)     
+
+1. Go to [T3000 Building Automation System project](https://github.com/temcocontrols/T3000_Building_Automation_System) owned by temcocontrols.      
+
+1. Fork it by clicking on Fork.      
+![forking6fork.jpg](http://imageshack.us/a/img40/3649/forking6fork.jpg)     
+
+1. Developer home page on github.com will look like this.
+![forking7forkingdone.jpg](http://imageshack.us/a/img28/4056/forking7forkingdone.jpg)
 
 
 
