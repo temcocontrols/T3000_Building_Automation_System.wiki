@@ -1,8 +1,7 @@
 1. Developer logs in     
 ![forking1login.jpg](http://imageshack.us/a/img855/268/forking1login.jpg)     
 
-1. Generate and add SSH key     
-![forking2generatessh.jpg](http://imageshack.us/a/img841/7046/forking2generatessh.jpg)     
+1. Generate and add SSH key, if not already done. Refer [this](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Setting-up-SSH-key) for the same.     
 
 1. Go to [T3000 Building Automation System project](https://github.com/temcocontrols/T3000_Building_Automation_System) owned by temcocontrols.      
 
