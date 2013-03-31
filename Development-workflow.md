@@ -3,3 +3,9 @@ Development workflow for working with T3000 Building Automation Project can be d
 1. One-time activity    
 1. Day-to-day activities    
 
+### One-time activity     
+
+### Day-to-day activities
+
+
+
