@@ -3,9 +3,14 @@ Development workflow for working with T3000 Building Automation Project can be d
 1. One-time activity    
 1. Day-to-day activities    
 
-### One-time activity     
+### 1. One-time activity     
+1.1 Forking base repo    
+1.2 Cloning the fork     
 
-### Day-to-day activities
-
+### 2. Day-to-day activities    
+2.1 Pull changes from base repo    
+2.2 Do some development    
+2.3 Push changes to fork    
+2.4 Generate pull request    
 
 
