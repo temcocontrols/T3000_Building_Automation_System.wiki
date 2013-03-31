@@ -9,9 +9,7 @@
 ![forking6fork.jpg](http://imageshack.us/a/img40/3649/forking6fork.jpg)     
 
 1. Developer home page on github.com will look like this.
-![forking7forkingdone.jpg](http://imageshack.us/a/img28/4056/forking7forkingdone.jpg)
-
-
+![forking7forkingdone.jpg](http://imageshack.us/a/img32/4056/forking7forkingdone.jpg)     
 
 ***   
 Quick Links:   
@@ -20,3 +18,5 @@ Quick Links:
 [Wiki Home](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki)    
 [Introduction to T3000 project](https://github.com/temcocontrols/T3000_Building_Automation_System#t3000-building-automation-system)    
 ***    
+
+
