@@ -4,7 +4,7 @@ In order to work on and contribute to T3000_Building_Automation_System project, 
 
 Have a look at readme.md for the overview of the project. 
 
-In order to get started with setting up TortoiseGit to work with Github.com and also on how to compile the project once it is in your local PC, visit [this](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Setting-up-TortoiseGit) page.
+In order to get started with setting up TortoiseGit to work with Github.com and also on how to compile the project once it is in your local PC, visit [this](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Working-with-T3000-Building-Automation-System) page.
 
 Day-to-day workflow is explained here (coming soon).    
 
@@ -12,4 +12,3 @@ Day-to-day workflow is explained here (coming soon).
 Quick Links:    
 [Introduction to T3000 project](https://github.com/temcocontrols/T3000_Building_Automation_System#t3000-building-automation-system)
 ***   
-
