@@ -24,6 +24,7 @@ Now, steps to commit are as follows:
 
 Click Close button.     
 
+Now we will see how to [push commited changes to your fork](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Push-changes-to-fork) on gthub.com. 
 
 ***   
 Quick Links:   
@@ -32,4 +33,3 @@ Quick Links:
 [Wiki Home](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki)    
 [Introduction to T3000 project](https://github.com/temcocontrols/T3000_Building_Automation_System#t3000-building-automation-system)    
 ***    
-
