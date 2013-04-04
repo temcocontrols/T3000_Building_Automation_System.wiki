@@ -22,5 +22,9 @@ Select destination remote as origin as shown in snap shot above. Click OK.
 
 ![push7progress3.jpg](http://imageshack.us/a/img40/8789/push7progress3.jpg)      
 
+![push8progress4.jpg](http://imageshack.us/a/img836/6928/push8progress4.jpg)     
 
+As shown in the last snap shot, push operation is successfully completed.      
+
+Next activity would be to generate a pull request to the base repo.     
 
