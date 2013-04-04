@@ -10,7 +10,7 @@ Now, as a developer, you would do some changes. Develop some logic, write some a
 
 ![coding3changesdone1.jpg](http://imageshack.us/a/img844/34/coding3changesdone1.jpg)     
 
-All the files and folders that are changed, marked by a red exclamation mark over their respective icons. 
+All the files and folders that are changed, are marked by a red exclamation mark over their respective icons. 
 
 And the upper level directory would look like this:      
 
