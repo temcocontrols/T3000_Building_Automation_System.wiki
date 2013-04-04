@@ -16,7 +16,7 @@ And the upper level directory would look like this:
 
 ![coding4changesdone2.jpg](http://imageshack.us/a/img828/1089/coding4changesdone2.jpg)      
 
-Now, next step is to [push the changes to your fork](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Push-changes-to-fork) on github.com.     
+Now, next step is to [commit your changes](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Commit-changes) locally.     
 
 
 ***   
