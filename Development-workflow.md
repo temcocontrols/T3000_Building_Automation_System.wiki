@@ -15,12 +15,13 @@ Development workflow for working with T3000 Building Automation Project can be d
 1.2 [Cloning the fork](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Cloning-the-fork)          
 
 ### 2. Day-to-day activities         
-2.1 Development and programming       
-2.2 Push changes to fork    
-2.3 Generate pull request    
-2.4 Participate in related discussion, if any     
-2.5 Accept Pull request (by reviewer)    
-2.5 Pull changes from base repo
+2.1 Development and programming    
+2.2 Commit changes   
+2.3 Push changes to fork    
+2.4 Generate pull request    
+2.5 Participate in related discussion, if any     
+2.6 Accept Pull request (by reviewer)    
+2.7 Pull changes from base repo
 
 
 ***   
