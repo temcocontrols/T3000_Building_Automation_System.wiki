@@ -28,8 +28,7 @@ Resolving deltas: 100% (361/361), done.
 ![cloning9done1.jpg](http://imageshack.us/a/img845/9084/cloning9done1.jpg)      
 ![cloning10done2.jpg](http://imageshack.us/a/img853/3316/cloning10done2.jpg)     
 
-Cloning is over. Now all one-time activities are over. Next, please read day-to-day activities. 
-
+Cloning is over. Next you have to do some settings in TortoiseGit.     
 
 ***   
 Quick Links:   
