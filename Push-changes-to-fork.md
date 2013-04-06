@@ -26,7 +26,7 @@ Select destination remote as origin as shown in snap shot above. Click OK.
 
 As shown in the last snap shot, push operation is successfully completed. Click Close button.     
 
-Next activity would be to generate a pull request to the base repo.     
+Next activity would be to [generate a pull request](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Generate-pull-request) to the base repo.     
 
 
 ***   
