@@ -8,4 +8,10 @@ Now next step would be to generate pull request once commits are pushed to githu
 
 4) Following page for New Pull Request appears. In the top part of the screen, we can see that this pull request is from fork repo (head repo) to bawe repo.          
 
-5) 
+5) Enter title and long message for the new pull request. The long message has to be descriptive enough to help reviewers. Read the message entered in the snapshot below. Click on send pull request button.          
+
+6) Following snapshot shows the screen which appears once Pull Request is successfully generated.       
+
+Now, generation of pull request is over. Next would be to review and approve the pull request by reviewer.          
+
+      
