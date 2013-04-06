@@ -2,7 +2,7 @@ Now next step would be to generate pull request once commits are pushed to githu
 
 1) Log in to your github account. Go to your fork repo. As shown in the snapshot below, files which are recently pushed are being shown.       
 
-Pr1
+![pullreq1forkrepopage.jpg](https://imageshack.us/a/img5/3246/pullreq1forkrepopage.jpg)
 
 2) You can click on Commits tab to have a look at all the commits that are pushed to github.com.       
 
