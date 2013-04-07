@@ -6,9 +6,44 @@ snap
 
 2) Reviewer at Temco Controls has to log in to temcocontrols account on github.com.           
 
-snap          
+snap 29 doc1.docx         
 
-3) 
+3) In the right bottom corner of the web page, there is a section named Your Repositories. There temcocontrols/T3000_Building_Automation_System would be found. Click on the same.          
+
+snap 30 Doc 1.docx
+
+4) Following screen appears. Click on Pull Request tab.           
+
+snap 31       
+
+5) Following screen appears. Here, reviewer can see all the Pull Requests sent from all the developers.            
+
+In the snap shot below, for example, previously raised example pull request from jay-github is shown. This summary page shows the title of the Pull Request, who has raised the same and when it is raised.             
+
+Click on the link on title of the Pull Request. In this case title of Pull Request is Example Pull Request. Click the same.            
+
+snap 32
+
+6) Following screen appears. This is the expanded view of example pull request.             
+
+Each pull request will have three tabs. They are: Discussion, Commits and Files Changed.             
+
+Discussion tab shows all the comments that developer as well as reviewer can enter.            
+
+Commits tab shows all the commits that are sent by Pull Request.           
+
+Files Changed shows all the files that have gone under a change.            
+
+snap 33       
+
+7) 
+
+
+
+
+
+
+
 
 
 
