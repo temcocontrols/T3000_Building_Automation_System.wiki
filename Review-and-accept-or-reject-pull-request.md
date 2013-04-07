@@ -36,7 +36,35 @@ Files Changed shows all the files that have gone under a change.
 
 snap 33       
 
-7) 
+7) This is the scrolled down view of above snap shot.          
+
+snap 34        
+
+8) Further scrolled down view.           
+
+Snap 35      
+
+9) Further scrolled down view.        
+
+snap 36 
+
+10) Go to Commits tab and check what all commits have happened. However, the latest one is the most important one and the one which would be merged.            
+
+snap 37         
+
+11) Click on View File.          
+
+snap 38
+
+12) The file would be shown in the browser itself if supported. Else a link for download will appear. This link is texted as View Raw.           
+
+snap 39        
+
+13) Also, reviewer can enter his comments in the space provided.         
+
+snap 40
+
+14) 
 
 
 
