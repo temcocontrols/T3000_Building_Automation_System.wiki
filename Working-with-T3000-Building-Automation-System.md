@@ -4,7 +4,7 @@
 1. [Installation of TortoiseGit](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Installation-of-TortoiseGit)  
 1. [Sign up for a github.com account](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Sign-up-for-github.com-account)   
 1. [Setting up SSH key](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Setting-up-SSH-key)  
-1. [Development Workflow](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Development-workflow) (in progress)   
+1. [Development Workflow](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Development-workflow)    
 
 ### Compiling T3000 project
 
