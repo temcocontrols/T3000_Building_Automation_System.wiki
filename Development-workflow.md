@@ -24,9 +24,8 @@ Development workflow for working with T3000 Building Automation Project can be d
 2.2 [Commit changes](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Commit-changes)      
 2.3 [Push changes to fork](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Push-changes-to-fork)    
 2.4 [Generate pull request](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Generate-pull-request)         
-2.5 Participate in related discussion, if any     
-2.6 Accept Pull request (by reviewer)    
-2.7 [Pull changes from base repo](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Pull-changes-from-base-repo)          
+2.5 [Review and Accept Pull request](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Review-and-accept-or-reject-pull-request)    
+2.6 [Pull changes from base repo](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Pull-changes-from-base-repo)          
 
 ***   
 Quick Links:   
