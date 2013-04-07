@@ -26,8 +26,7 @@ Development workflow for working with T3000 Building Automation Project can be d
 2.4 [Generate pull request](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Generate-pull-request)         
 2.5 Participate in related discussion, if any     
 2.6 Accept Pull request (by reviewer)    
-2.7 Pull changes from base repo
-
+2.7 [Pull changes from base repo](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Pull-changes-from-base-repo)          
 
 ***   
 Quick Links:   
