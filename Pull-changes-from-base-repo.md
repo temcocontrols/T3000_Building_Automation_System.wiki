@@ -4,15 +4,17 @@ Steps are as follows.
 
 1) Developer shall go to T3000 project folder on his or her local PC. Right-click on the folder. Go to TortoiseGit -> Pull...       
 
-P1          
+![pull1rightclick.jpg](https://imageshack.us/a/img7/4513/pull1rightclick.jpg)          
 
 2) Following dialog box appears. Select Remote Remote as 'upstream'. Click OK.         
 
-P2           
+![pull2remoteupstream.jpg](https://imageshack.us/a/img832/5944/pull2remoteupstream.jpg)           
 
 3) A dialog box showing the progress of pull appears as shown below.         
 
-P3  P4        
+![pull3progress1.jpg](https://imageshack.us/a/img715/1652/pull3progress1.jpg)            
+
+![pull4progress2.jpg](https://imageshack.us/a/img844/6894/pull4progress2.jpg)        
 
 4) Once the pulling operation is over, click OK.         
 
