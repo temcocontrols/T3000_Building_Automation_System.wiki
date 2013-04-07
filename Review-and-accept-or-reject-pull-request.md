@@ -64,7 +64,40 @@ snap 39
 
 snap 40
 
-14) 
+14) Reviewer can comment on pull request as well as can merge the pull request. 
+Comment is entered as follows on the Pull Request. Reviewer enters the text. And clicks on Comment button.         
+
+snap 41
+
+15) Once the comment in entered, it appears as shown in the snap shot below.          
+
+Snap 42 
+
+16) To merge the pull request, click on Merge Pull Request.           
+
+snap 43
+
+17) Screen as shown below appears. Reviewer can enter the comments for merging in the space provided for the same.           
+
+snap 44 
+
+18) Now click on Confirm Merge.           
+
+swap 45
+
+19) The Pull Request is now closed. This is shown in the screen shot below.        
+
+snap 46
+
+20) Scrolling the same page down reveals some more details.         
+
+Snap 47
+
+21) Scrolled down further.         
+
+snap 48 
+
+22) 
 
 
 
