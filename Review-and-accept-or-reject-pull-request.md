@@ -1,30 +1,26 @@
 This page will explain you how to review Pull Request and accept or reject the same. Steps for the same are as given below:       
 
-1) Once the pull request is generated, an email is sent to reviewer at temcocontrols.         
+1) Reviewer at Temco Controls has to log in to temcocontrols account on github.com.           
 
-snap         
+![merging1login.jpg](http://imageshack.us/a/img819/5355/merging1login.jpg)         
 
-2) Reviewer at Temco Controls has to log in to temcocontrols account on github.com.           
+2) In the right bottom corner of the web page, there is a section named Your Repositories. There temcocontrols/T3000_Building_Automation_System would be found. Click on the same.          
 
-snap 29 doc1.docx         
+![merging2gotorepo.jpg](http://imageshack.us/a/img803/7836/merging2gotorepo.jpg)       
 
-3) In the right bottom corner of the web page, there is a section named Your Repositories. There temcocontrols/T3000_Building_Automation_System would be found. Click on the same.          
+3) Following screen appears. Click on Pull Request tab.           
 
-snap 30 Doc 1.docx
+![merging3pullreqtab.jpg](http://imageshack.us/a/img547/1720/merging3pullreqtab.jpg)      
 
-4) Following screen appears. Click on Pull Request tab.           
-
-snap 31       
-
-5) Following screen appears. Here, reviewer can see all the Pull Requests sent from all the developers.            
+4) Following screen appears. Here, reviewer can see all the Pull Requests sent from all the developers.            
 
 In the snap shot below, for example, previously raised example pull request from jay-github is shown. This summary page shows the title of the Pull Request, who has raised the same and when it is raised.             
 
 Click on the link on title of the Pull Request. In this case title of Pull Request is Example Pull Request. Click the same.            
 
-snap 32
+![merging4pullreq.jpg](http://imageshack.us/a/img51/7735/merging4pullreq.jpg)      
 
-6) Following screen appears. This is the expanded view of example pull request.             
+5) Following screen appears. This is the expanded view of example pull request.             
 
 Each pull request will have three tabs. They are: Discussion, Commits and Files Changed.             
 
@@ -34,81 +30,60 @@ Commits tab shows all the commits that are sent by Pull Request.
 
 Files Changed shows all the files that have gone under a change.            
 
-snap 33       
+![merging5expviewofpullre.jpg](http://imageshack.us/a/img820/9513/merging5expviewofpullre.jpg)     
 
-7) This is the scrolled down view of above snap shot.          
+6) This is the scrolled down view of above snap shot.          
 
-snap 34        
+![merging6expviewofpullre.jpg](http://imageshack.us/a/img689/1397/merging6expviewofpullre.jpg)       
 
-8) Further scrolled down view.           
+7) Further scrolled down view.           
 
-Snap 35      
+![merging7expviewofpullre.jpg](http://imageshack.us/a/img28/739/merging7expviewofpullre.jpg)      
 
-9) Further scrolled down view.        
+8) Further scrolled down view.        
 
-snap 36 
+![merging8expviewofpullre.jpg](http://imageshack.us/a/img845/5588/merging8expviewofpullre.jpg)      
 
-10) Go to Commits tab and check what all commits have happened. However, the latest one is the most important one and the one which would be merged.            
+9) Go to Commits tab and check what all commits have happened. However, the latest one is the most important one and the one which would be merged.            
 
-snap 37         
+![merging9commitstab.jpg](http://imageshack.us/a/img547/7700/merging9commitstab.jpg)      
 
-11) Click on View File.          
+10) Click on View File.          
 
-snap 38
+![merging10viewfile.jpg](http://imageshack.us/a/img18/3407/merging10viewfile.jpg)     
 
-12) The file would be shown in the browser itself if supported. Else a link for download will appear. This link is texted as View Raw.           
+11) The file would be shown in the browser itself if supported. Else a link for download will appear. This link is texted as View Raw.           
 
-snap 39        
+![merging11viewraw.jpg](http://imageshack.us/a/img132/6990/merging11viewraw.jpg)       
 
-13) Also, reviewer can enter his comments in the space provided.         
+12) Also, reviewer can enter his comments in the space provided.         
 
-snap 40
+![merging12entercomments.jpg](http://imageshack.us/a/img404/4480/merging12entercomments.jpg)      
 
-14) Reviewer can comment on pull request as well as can merge the pull request. 
+13) Reviewer can comment on pull request as well as can merge the pull request. 
 Comment is entered as follows on the Pull Request. Reviewer enters the text. And clicks on Comment button.         
 
-snap 41
+![merging13enteredcomment.jpg](http://imageshack.us/a/img191/9073/merging13enteredcomment.jpg)      
 
-15) Once the comment in entered, it appears as shown in the snap shot below.          
+14) Once the comment in entered, it appears as shown in the snap shot below.          
 
-Snap 42 
+![merging14enteredcomment.jpg](http://imageshack.us/a/img607/759/merging14enteredcomment.jpg)      
 
-16) To merge the pull request, click on Merge Pull Request.           
+15) To merge the pull request, click on Merge Pull Request.           
 
-snap 43
+![merging15mergepullreq.jpg](http://imageshack.us/a/img197/5848/merging15mergepullreq.jpg)      
 
-17) Screen as shown below appears. Reviewer can enter the comments for merging in the space provided for the same.           
+16) Screen as shown below appears. Reviewer can enter the comments for merging in the space provided for the same.           
 
-snap 44 
+![merging16mergecomments.jpg](http://imageshack.us/a/img826/2274/merging16mergecomments.jpg)       
 
-18) Now click on Confirm Merge.           
+17) Now click on Confirm Merge.           
 
-swap 45
+![merging17confirmmerge.jpg](http://imageshack.us/a/img11/2012/merging17confirmmerge.jpg)      
 
-19) The Pull Request is now closed. This is shown in the screen shot below.        
+18) The Pull Request is now closed. This is shown in the screen shot below.        
 
-snap 46
-
-20) Scrolling the same page down reveals some more details.         
-
-Snap 47
-
-21) Scrolled down further.         
-
-snap 48 
-
-22) 
-
-
-
-
-
-
-
-
-
-
-
+![merging18closedpullreq.jpg](http://imageshack.us/a/img5/8149/merging18closedpullreq.jpg)     
 
 
 ***   
