@@ -4,7 +4,11 @@ This page will explain you how to review Pull Request and accept or reject the s
 
 snap         
 
-2)             
+2) Reviewer at Temco Controls has to log in to temcocontrols account on github.com.           
+
+snap          
+
+3) 
 
 
 
@@ -18,4 +22,3 @@ Quick Links:
 [Wiki Home](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki)    
 [Introduction to T3000 project](https://github.com/temcocontrols/T3000_Building_Automation_System#t3000-building-automation-system)    
 ***    
-
