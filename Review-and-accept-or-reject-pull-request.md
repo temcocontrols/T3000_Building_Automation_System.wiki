@@ -1,6 +1,10 @@
+This page will explain you how to review Pull Request and accept or reject the same. Steps for the same are as given below:       
 
+1) Once the pull request is generated, an email is sent to reviewer at temcocontrols.         
 
+snap         
 
+2)             
 
 
 
@@ -14,5 +18,4 @@ Quick Links:
 [Wiki Home](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki)    
 [Introduction to T3000 project](https://github.com/temcocontrols/T3000_Building_Automation_System#t3000-building-automation-system)    
 ***    
-
 
