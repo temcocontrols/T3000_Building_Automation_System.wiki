@@ -12,4 +12,4 @@ Day-to-day workflow is explained [here](https://github.com/temcocontrols/T3000_B
 Quick Links:    
 [Introduction to T3000 project](https://github.com/temcocontrols/T3000_Building_Automation_System#t3000-building-automation-system)
 ***   
-![T3000_Building_Automation_System](http://www.imagesocket.com/photos/guest/2613961)
+![The Screen Capture of T3000_Building_Automation_System _1](http://is200.imagesocket.com/images/2013/05/22/2613961-tt4c.jpg)
