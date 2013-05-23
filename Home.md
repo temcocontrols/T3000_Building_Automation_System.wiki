@@ -13,3 +13,6 @@ Quick Links:
 [Introduction to T3000 project](https://github.com/temcocontrols/T3000_Building_Automation_System#t3000-building-automation-system)
 ***   
 ![The Screen Capture of T3000_Building_Automation_System _1](http://is200.imagesocket.com/images/2013/05/22/2613961-tt4c.jpg)
+![Tstat_6](http://is200.imagesocket.com/images/2013/05/22/2613968-bkdu.jpg)
+![Parameter](http://is100.imagesocket.com/images/2013/05/22/2613976-ddhj.jpg)
+![NC](http://is200.imagesocket.com/images/2013/05/22/2613977-u9dw.jpg)
