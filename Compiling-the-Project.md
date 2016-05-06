@@ -14,3 +14,5 @@ Here is the project folder hierarchy for the project, each folder has a library 
 
 5. The output of the compile process is stored in this folder: 
 ![compiling2start.jpg](https://github.com/temcocontrols/T3000_Building_Automation_System/blob/master/image/T3000_5.jpg) 
+
+ Or if you are using 2015, the output folder will be called  T3000 Output -VS2015.
