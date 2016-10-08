@@ -1,10 +1,10 @@
 Welcome to the T3000_Building_Automation_System wiki!    
 
-In order to work on and contribute to T3000_Building_Automation_System project, you as a developer need to follow certain instructions. Here, this wiki would include steps to get started, initial setup, and how day-to-day activity shall be performed in order to contribute productively towards the project.   
+This wiki shows the steps required to get started developing with the T3000 building automation system.
 
-Have a look at readme.md for the overview of the project. 
+First off, have a look at readme.md for the overview of the project. 
 
-In order to get started with setting up TortoiseGit to work with Github.com and also on how to compile the project once it is in your local PC, visit [this](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Working-with-T3000-Building-Automation-System) page.
+In order to get started with setting up TortoiseGit to work with Github.com and also on how to compile the project once it is in your PC, visit [this](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Working-with-T3000-Building-Automation-System) page.
 
 Day-to-day workflow is explained [here](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Development-workflow).          
 
