@@ -9,7 +9,8 @@ This is the view from the Github client, make sure you select the correct branch
 
 
 3) Now generate the Pull Request
-A Pull Request is simply a notification to other members of the team to let them know you have done some work and would like to see it merged to the main project. Go to your personal repository on github.com and select the branch where you have done your work. Then click on the 'Pull Request' at Tab16 as shown in the snapshot below. A dialog pops up at Tab17  where you can select your local repo->branch and the target repo->branch on the main repo. Add some notes at Tab18 and hit the Create Pull request button at Tab 19.        
+
+A Pull Request is your notification to other members of the team to let them know you have done some work and would like to see it merged to the main project. Go to your personal repository on github.com and select the branch where you have done your work. Then click on the 'Pull Request' at Tab16 as shown in the snapshot below. A dialog pops up at Tab17  where you can select your local repo->branch and the target repo->branch on the main repo. Add some notes at Tab18 and hit the Create Pull request button at Tab 19.        
 
 ![Creating the Pull Request](https://github.com/temcocontrols/T3000_Building_Automation_System/blob/master/Documentation/GithubImages/CompileSteps7.jpg)
 
