@@ -1,5 +1,6 @@
 Now next step would be to generate pull request once commits are pushed to github.com. Steps for the same would be as follows:      
 1) Open up Github client and select the correct branch
+
 This is the view from the Github client, make sure you select the correct branch at Tab10. Hit the 'Fetch Origin' at Tab11 to make sure you have the latest changes if any, from github. At Tab 12 you can see all the files on your PC which are different from those on the github repo. When you are ready to push the latest changes to your personal repo give the changes a name and add some notes a Tab13. When you are done, hit the Push Origin icon at Tab14 to send the changes to github. Log into github, select the repo and branch to see the changes at Tab15. 
 
 ![Pushing changes to github](https://github.com/temcocontrols/T3000_Building_Automation_System/blob/master/Documentation/GithubImages/CompileSteps6.jpg)
