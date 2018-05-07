@@ -24,66 +24,54 @@ Click on the link on title of the Pull Request. In this case title of Pull Reque
 
 Each pull request will have three tabs. They are: Discussion, Commits and Files Changed.             
 
-Discussion tab shows all the comments that developer as well as reviewer can enter.            
+Conversation tab shows all the comments between developer and reviewer for this particular pull request.            
 
-Commits tab shows all the commits that are sent by Pull Request.           
+Commits at tab 23 shows all the commits that are sent in this Pull Request.           
 
-Files Changed shows all the files that have gone under a change.            
+Files Changed at Tab 24 shows all the files that have changed.            
 
-![merging5expviewofpullre.jpg](http://imageshack.us/a/img820/9513/merging5expviewofpullre.jpg)     
+![Pull Request](https://github.com/temcocontrols/T3000_Building_Automation_System/blob/master/Documentation/GithubImages/CompileSteps9.jpg)
 
-6) This is the scrolled down view of above snap shot.          
 
-![merging6expviewofpullre.jpg](http://imageshack.us/a/img689/1397/merging6expviewofpullre.jpg)       
+9) Go to Commits tab and review all the commits covered by this pull request.
 
-7) Further scrolled down view.           
 
-![merging7expviewofpullre.jpg](http://imageshack.us/a/img28/739/merging7expviewofpullre.jpg)      
-
-8) Further scrolled down view.        
-
-![merging8expviewofpullre.jpg](http://imageshack.us/a/img845/5588/merging8expviewofpullre.jpg)      
-
-9) Go to Commits tab and check what all commits have happened. However, the latest one is the most important one and the one which would be merged.            
-
-![merging9commitstab.jpg](http://imageshack.us/a/img547/7700/merging9commitstab.jpg)      
 
 10) Click on View File.          
 
-![merging10viewfile.jpg](http://imageshack.us/a/img18/3407/merging10viewfile.jpg)     
+
 
 11) The file would be shown in the browser itself if supported. Else a link for download will appear. This link is texted as View Raw.           
 
-![merging11viewraw.jpg](http://imageshack.us/a/img132/6990/merging11viewraw.jpg)       
+
 
 12) Also, reviewer can enter his comments in the space provided.         
 
-![merging12entercomments.jpg](http://imageshack.us/a/img404/4480/merging12entercomments.jpg)      
+
 
 13) Reviewer can comment on pull request as well as can merge the pull request. 
 Comment is entered as follows on the Pull Request. Reviewer enters the text. And clicks on Comment button.         
 
-![merging13enteredcomment.jpg](http://imageshack.us/a/img191/9073/merging13enteredcomment.jpg)      
+
 
 14) Once the comment in entered, it appears as shown in the snap shot below.          
 
-![merging14enteredcomment.jpg](http://imageshack.us/a/img607/759/merging14enteredcomment.jpg)      
+
 
 15) To merge the pull request, click on Merge Pull Request.           
 
-![merging15mergepullreq.jpg](http://imageshack.us/a/img197/5848/merging15mergepullreq.jpg)      
+
 
 16) Screen as shown below appears. Reviewer can enter the comments for merging in the space provided for the same.           
 
-![merging16mergecomments.jpg](http://imageshack.us/a/img826/2274/merging16mergecomments.jpg)       
 
 17) Now click on Confirm Merge.           
 
-![merging17confirmmerge.jpg](http://imageshack.us/a/img11/2012/merging17confirmmerge.jpg)      
+
 
 18) The Pull Request is now closed. This is shown in the screen shot below.        
 
-![merging18closedpullreq.jpg](http://imageshack.us/a/img5/8149/merging18closedpullreq.jpg)     
+
 
 
 ***   
