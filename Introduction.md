@@ -1,1 +1,0 @@
-Moved to [readme.md](https://github.com/temcocontrols/T3000_Building_Automation_System#t3000-building-automation-system). 
