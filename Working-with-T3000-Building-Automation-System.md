@@ -1,3 +1,7 @@
+Note: This wiki needs o be updated. Now we're using Visual Studio Community edition which can be downloaded for free from this linkk: 
+https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=15
+
+
 ### Setting up of TortoiseGit involves following steps:   
 
 1. [Installation of msysgit](https://github.com/temcocontrols/T3000_Building_Automation_System/wiki/Installation-of-msysgit), the windows version of Git  
