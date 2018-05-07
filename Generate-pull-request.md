@@ -4,39 +4,36 @@ This is the view from the Github client, make sure you select the correct branch
 
 ![Pushing changes to github](https://github.com/temcocontrols/T3000_Building_Automation_System/blob/master/Documentation/GithubImages/CompileSteps6.jpg)
 
-
-2) You can click on Commits tab to have a look at all the commits that are pushed to github.com.       
-
-
-![pullreq2commitsview.jpg](https://imageshack.us/a/img833/1621/pullreq2commitsview.jpg)        
+  
 
 
-3) Now to start generating Pull Request,  click on Pull Request button as shown in the snapshot below.        
+3) Now generate the Pull Request
+A Pull Request is simply a notification to other members of the team to let them know you have done some work and would like to see it merged to the main project. Go to your personal repository on github.com and select the branch where you have done your work. Then click on the 'Pull Request' at Tab16 as shown in the snapshot below. A dialog pops up at Tab17  where you can select your local repo->branch and the target repo->branch on the main repo. Add some notes at Tab18 and hit the Create Pull request button at Tab 19.        
+
+![Creating the Pull Request](https://github.com/temcocontrols/T3000_Building_Automation_System/blob/master/Documentation/GithubImages/CompileSteps7.jpg)
 
 
-![pullreq3pullrequestbtn.jpg](https://imageshack.us/a/img41/8324/pullreq3pullrequestbtn.jpg)       
 
 
-4) Following page for New Pull Request appears. In the top part of the screen, we can see that this pull request is from fork repo (head repo) to bawe repo.       
+4) Now all that remains is for the main repo administrator to approve the changes and merge to the main repository. Here is the screen where that gets done for your reference, you need not take care of this step unless you are the Administrator for the repo. 
+![Merging the pull request](https://github.com/temcocontrols/T3000_Building_Automation_System/blob/master/Documentation/GithubImages/CompileSteps7.jpg)     
 
 
-![pullreq4newpullreqedit1.jpg](https://imageshack.us/a/img546/2026/pullreq4newpullreqedit1.jpg)          
 
 
 5) Enter title and long message for the new pull request. The long message has to be descriptive enough to help reviewers. Read the message entered in the snapshot below. Click on send pull request button.          
 
 
-![pullreq6newpullreqedit3.jpg](https://imageshack.us/a/img90/792/pullreq6newpullreqedit3.jpg)        
 
 
 6) Following snapshot shows the screen which appears once Pull Request is successfully generated.       
 
 
-![pullreq7pullrequested.jpg](https://imageshack.us/a/img560/8549/pullreq7pullrequested.jpg)       
 
 
 Now, generation of pull request is over. Next would be to review and approve the pull request by reviewer.          
 
+![Pushing changes to github](https://github.com/temcocontrols/T3000_Building_Automation_System/blob/master/Documentation/GithubImages/CompileSteps8.jpg)
 
  
 ***      
