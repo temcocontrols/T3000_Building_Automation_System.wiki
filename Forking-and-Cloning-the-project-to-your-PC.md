@@ -1,0 +1,23 @@
+Fork the project 
+
+1) Sign into Github under your own personal account
+Browse to the T3000 repo on github as shown at Tab1
+
+https://github.com/temcocontrols/T3000_Building_Automation_System
+
+and select the Fork icon at Tab2. Create a branch for your day to day work as shown at Tabs 3 and 4, here its called MyBranch. 
+
+![Forking the project to your PC](https://github.com/temcocontrols/T3000_Building_Automation_System/blob/master/Documentation/GithubImages/CompileSteps3.jpg)
+
+After a short while you have your very own branch on your very own Github account where you can make changes and eventually push them to the main repository. More on that later, first we have to clone the repo to your local PC. 
+
+1) Decide the directory which you want to make as your repo and working directory on your local PC. Right-click there. From the context menu, select Git clone...     
+![Cloning](https://github.com/temcocontrols/T3000_Building_Automation_System/blob/master/Documentation/GithubImages/CompileSteps3.5.jpg) 
+
+4) Cloning begins and proceeds as shown below.     
+![Cloning](https://github.com/temcocontrols/T3000_Building_Automation_System/blob/master/Documentation/GithubImages/CompileSteps3.6.jpg) 
+
+5) Following figure shows how directories would look like once cloning is over.     
+![Cloning](https://github.com/temcocontrols/T3000_Building_Automation_System/blob/master/Documentation/GithubImages/CompileSteps3.7.jpg) 
+
+
