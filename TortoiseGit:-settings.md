@@ -1,3 +1,5 @@
+This is an old workflow method using TortoiseGit, now the preferred method is Github Desktop client. 
+
 Once cloning of the fork is done, make sure following settings wrt TortoiseGit are done.      
 
 1) Go to T3000 project folder. Right click and click on TortoiseGit -> Settings.     
