@@ -1,14 +1,14 @@
 Before learning on how we would proceed with development workflow, it is important to understand a few github terms. They are as follows:     
 
 1. **Base repo:**    
-temcocontrols/T3000_Building_Automation_System. Base repo is the main repository of the code. This shall correspond to the finalized work of the team.         
-1. **Fork repo:**       
-Each fork of the main repo corresponds to a team member’s work. In the case of this demo the repo is forked under a demo account called: https://github.com/TemcocontrolsArry 
+temcocontrols/T3000_Building_Automation_System. The base repo is the main repository of code for the project. This contains all the latest code as well as all earlier versions since the beginning of time.  
+1. **Forked repos:**       
+Each fork of the main repo corresponds to a team member’s work, it is a copy of the main repo created under the contributor's own github account. In the screen shots used in this wiki the repo is forked under a demo account called: https://github.com/TemcocontrolsArry 
 1. **Branch:**       
-Each branch within the fork and/or in the main repo can correspond to various veins of the project such as different channels of development, hotfixes or experimental work.    
+Each branch within the fork and also in the main repo there are several branches which correspond to various efforts in the project such as different channels of development, hotfixes or experimental work.    
 1. **Pull request:**        
-The pull request (in the Github ecosystem) usually is a request for work done in a particular branch to be pulled into the main branch. Every time a task is completed we create a pull request corresponding to the commits made in that task. These commits are pulled from my fork to the main repo.     
-
+A pull request is a request for work done in a particular fork or branch to be pulled into the main branch. Every time a task is completed we create a pull request corresponding to the commits made in that task. These commits are pulled from the fork-> branch to the main repo -> main branch usually.     
+ 
 Development workflow for working with T3000 Building Automation Project can be divided in to two parts:    
 
 1. One-time activity    
