@@ -3,11 +3,11 @@ Before learning on how we would proceed with development workflow, it is importa
 1. **Base repo:**    
 temcocontrols/T3000_Building_Automation_System. Base repo is the main repository of the code. This shall correspond to the finalized work of the team.         
 1. **Fork repo:**       
-Each fork of the main repo corresponds to a team member’s work. In my case, this repo is: jay-github/ T3000_Building_Automation_System.        
+Each fork of the main repo corresponds to a team member’s work. In the case of this demo the repo is forked under a demo account called: https://github.com/TemcocontrolsArry 
 1. **Branch:**       
-Each branch within the fork and/or in the main repo can correspond to several kinds of things depending on how you want to work. Usually, each branch refers to a version of the project but can also correspond to different channels of development, like hotfixes or experimental work.    
+Each branch within the fork and/or in the main repo can correspond to various veins of the project such as different channels of development, hotfixes or experimental work.    
 1. **Pull request:**        
-The pull request (in the Github ecosystem) corresponds to the task. Every time I want to contribute an isolated finished task to the main repo, I create a pull request corresponding to the commits made in that task. These commits are pulled from my fork to the main repo.     
+The pull request (in the Github ecosystem) usually is a request for work done in a particular branch to be pulled into the main branch. Every time a task is completed we create a pull request corresponding to the commits made in that task. These commits are pulled from my fork to the main repo.     
 
 Development workflow for working with T3000 Building Automation Project can be divided in to two parts:    
 
