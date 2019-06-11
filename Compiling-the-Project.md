@@ -1,18 +1,19 @@
-To compile the T3000 project, you will need Visual Studio 2015 or 2010. 
-Here is the project folder hierarchy for the project, each folder has a library for a certain function within T3000.
-![compiling2start.jpg](https://github.com/temcocontrols/T3000_Building_Automation_System/blob/master/image/T3000_1.jpg) 
+To compile the T3000 project, you will need Visual Studio 2015, previously it was also compatible with Visual Studio 2010 but support for VS2010 has been dropped.
 
-2. If you use VS 2010, you can click T3000 - VS2010.sln to open the project. 
-   If you use VS2015, click on the T3000-VS2015.sln file. 
-![compiling2start.jpg](https://github.com/temcocontrols/T3000_Building_Automation_System/blob/master/image/T3000_2.jpg) 
+If not already installed you will need the latest version of [Visual Studio 2015](https://visualstudio.microsoft.com/vs/older-downloads/). In order to download you must log into the Microsoft site.
 
-3. Then click on Build Solution, F7.   
-![compiling2start.jpg](https://github.com/temcocontrols/T3000_Building_Automation_System/blob/master/image/T3000_3.jpg) 
+Then clone the [Temco Controls T3000 Building Automation System](https://github.com/temcocontrols/T3000_Building_Automation_System) - this can be done either using git from [command line](https://help.github.com/en/articles/set-up-git), [Desktop](https://desktop.github.com/), or from within Visual Studio itself.
 
-4. The output log will show the process of building the application. There are a lot of warnings which can be ignored. 
-![compiling2start.jpg](https://github.com/temcocontrols/T3000_Building_Automation_System/blob/master/image/T3000_4.jpg) 
+Command Line instructions can be found at the above link.  To Clone a repository with the Desktop version click on File -> Clone repository
 
-5. The output of the compile process is stored in this folder: 
-![compiling2start.jpg](https://github.com/temcocontrols/T3000_Building_Automation_System/blob/master/image/T3000_5.jpg) 
+![File -> Clone Repository](github_desktop_clone_repo.png)
 
- Or if you are using 2015, the output folder will be called  T3000 Output -VS2015.
+Go to the [repository location](https://github.com/temcocontrols/T3000_Building_Automation_System), then select your branch (if allocated), click the green 'Clone or download' button then and click on the small icon to the right of the URL which will copy it to your clipboard
+
+![Copy repository link](copy_repo_url.png)
+
+and then click on the URL tab in Github Desktop and paste into the 'Repository URL or Github username and repository entry box
+
+![URL tab](github_desktop_paste_url.png)
+
+Click on the 'Choose' button to select the local directory that you would like to clone the files to - keep in mind the repository is several hundred MB.
