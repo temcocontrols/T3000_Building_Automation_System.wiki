@@ -2,7 +2,7 @@ The latest version of the T3000 project requires Visual Studio 2015, previously 
 
 If not already installed you will need the latest version of [Visual Studio 2015](https://visualstudio.microsoft.com/vs/older-downloads/). In order to download you must log into the Microsoft site.
 
-Once VS 2015 has been installed then clone the [Temco Controls T3000 Building Automation System](https://github.com/temcocontrols/T3000_Building_Automation_System) Github repository - this can be done either using git from [command line](https://help.github.com/en/articles/set-up-git), [Github Desktop](https://desktop.github.com/), or from within Visual Studio itself.
+Once VS 2019 has been installed then clone the [Temco Controls T3000 Building Automation System](https://github.com/temcocontrols/T3000_Building_Automation_System) Github repository - this can be done either using git from [command line](https://help.github.com/en/articles/set-up-git), [Github Desktop](https://desktop.github.com/), or from within Visual Studio itself.
 
 Command Line instructions can be found at the above link.  To Clone a repository with the Desktop version click on 'File -> Clone repository'
 
