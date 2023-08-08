@@ -1,4 +1,4 @@
-The latest version of the T3000 project requires Visual Studio 2015, previously it was also compatible with Visual Studio 2010 but support for VS2010 has been dropped.
+The latest version of the T3000 project requires Visual Studio 2019, previously it was also compatible with Visual Studio 2010 but support for VS2010 has been dropped.
 
 If not already installed you will need the latest version of [Visual Studio 2019](https://visualstudio.microsoft.com/vs/older-downloads/). In order to download you must log into the Microsoft site.
 
