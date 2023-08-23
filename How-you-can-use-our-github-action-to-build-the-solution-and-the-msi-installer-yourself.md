@@ -22,7 +22,7 @@ Sure, here's a step-by-step guide on how to draft a new release on GitHub:
 ![Releases-·-temcocontrols-T3000_Building_Automation_System](https://github.com/temcocontrols/T3000_Building_Automation_System/assets/65740463/6ae499c6-2bdd-4e04-a1ea-dcf2e4d497b0)
 
 
-5. **Tag Version**: In the "Tag version" field, enter the version number for your release. This can be in any format you choose (e.g., v1.0.0, 1.1-beta, etc.). This tag is used to mark the specific commit or branch that the release corresponds to.
+5. **Tag Version**: In the "Tag version" field, enter the version number for your release. This can be in any format you choose (e.g., v1.0.0, v20230823, etc.). This tag is used to mark the specific commit or branch that the release corresponds to.
 
 6. **Release Title**: Enter a title for your release. This title should be descriptive and give users an idea of what this release includes.
 
